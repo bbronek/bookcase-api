@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # check=error=true
 
-FROM docker.io/library/ruby:4.0.9-slim AS base
+FROM docker.io/library/ruby:4.0.10-slim AS base
 
 WORKDIR /app
 
